@@ -1,0 +1,5 @@
+Otro ejemplo podría ser: 
+{
+  "tipo": "Aseo y limpieza",
+  "descripcion": "Acumulación de bolsas de basura en la esquina principal de la calle 5."
+}

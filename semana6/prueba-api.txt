@@ -1,0 +1,27 @@
+El servidor al enviar la petición POST con el JSON 
+{
+  "nombre": "Maria",
+  "mensaje": "Hola comunidad"
+}
+
+devuelve la respuesta 
+{
+  "estado": "Datos recibidos",
+  "nombre": "Maria",
+  "mensaje": "Hola comunidad"
+}
+ 
+Si le cambio el nombre por: 
+{
+  "nombre": "Gabriela",
+  "mensaje": "Hola comunidad"
+}
+
+da la respuesta: 
+{
+  "estado": "Datos recibidos",
+  "nombre": "Gabriela",
+  "mensaje": "Hola comunidad"
+}
+
+lo que indica que el servidor funciona corrrectamente 

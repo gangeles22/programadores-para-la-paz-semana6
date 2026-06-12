@@ -1,0 +1,23 @@
+info:
+  name: post_incidencias_semana6
+  type: http
+  seq: 1
+
+http:
+  method: POST
+  url: http://localhost:3000/incidencia
+  auth: inherit
+
+body:
+  mode: json
+  json: |
+    {
+      "tipo": "Iluminación pública",
+      "descripcion": "La comunidad reporta que una lámpara del parque no funciona desde hace varios días."
+    }
+
+settings:
+  encodeUrl: true
+  timeout: 0
+  followRedirects: true
+  maxRedirects: 5​
